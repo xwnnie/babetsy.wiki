@@ -17,7 +17,7 @@
 
 ## 4. Reviews
 * all users can view reviews on a product
-* users who have purchased a product can post comments on it
+* users who have purchased a product can post reviews on it
 * logged in users can edit their own reviews
 * logged in users can delete their own reviews
 
@@ -33,6 +33,6 @@
 
 ## 7. Favorites
 * logged in users can add any product to their list of favorite 
-* logged in users can view all product in their list of favorite
+* logged in users can view all products in their list of favorite
 * logged in users can remove any product from their list of favorite 
 
