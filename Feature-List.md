@@ -2,8 +2,8 @@
 ## 1. New account creation, login, and guest/demo login
 * sign-up, login, log out
 * demo login
-* Users can't use certain features without logging in, such as adding to shopping cart and checking out and browsing order history.
-* Logged out users are directed to home page.
+* users can't use certain features without logging in, such as adding to shopping cart and checking out and browsing order history.
+* logged out users are directed to home page.
 
 ## 2. Product Listing
 * all users can browse product listings
