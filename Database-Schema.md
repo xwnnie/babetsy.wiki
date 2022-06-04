@@ -48,6 +48,7 @@
 |product_id|integer|not null|
 |quantity|integer|not null|
 |order_number|integer|not null|
+|created_at|datetime|not null|
 
 * buyer_id references Users table
 * product_id references Products table
@@ -73,7 +74,6 @@
 |   id       | integer   | not null, primary key|
 |user_id|integer|not null|
 |product_id|integer|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+
 * user_id references Users table
-* photoId references Photos table
+* product_id references Products table
