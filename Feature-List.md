@@ -15,11 +15,11 @@
 * logged in users can remove any product from their shopping cart 
 
 
-## 4. Comments
-* all users can view comments on a product
-* logged in users can post comments on a product
-* logged in users can edit their own comments
-* logged in users can delete their own comments
+## 4. Reviews
+* all users can view reviews on a product
+* users who have purchased a product can post comments on it
+* logged in users can edit their own reviews
+* logged in users can delete their own reviews
 
 
 ## 5. Search
