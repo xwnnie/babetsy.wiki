@@ -12,14 +12,13 @@
 * PUT /api/users/:userId/cart/:productId  (update quantity)
 * DELETE /api/users/:userId/cart/:productId
 
-
 ## Orders
 * POST /api/users/:userId/orders
 
 ## Reviews
 * POST /api/products/:productId/reviews
-* PUT /reviews/:reviewId
-* DELETE /reviews/:reviewId
+* PUT /api/reviews/:reviewId
+* DELETE /api/reviews/:reviewId
 
 ## Favorites
 * POST /api/users/:userId/faves 
