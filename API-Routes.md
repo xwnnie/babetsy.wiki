@@ -4,7 +4,7 @@
 ## A single product (product info, reviews)
 * GET /api/products/:productId
 
-## User (profile info, shopping cart, order history)
+## User (profile info, shopping cart, order history, favorites)
 * GET /api/users/:userId 
 
 ## Shopping cart
@@ -20,5 +20,9 @@
 * POST /api/products/:productId/reviews
 * PUT /reviews/:reviewId
 * DELETE /reviews/:reviewId
+
+## Favorites
+* POST /api/users/:userId/faves 
+* DELETE /api/users/:userId/faves/:productId
 
 
