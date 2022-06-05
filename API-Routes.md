@@ -8,13 +8,13 @@
 * GET /api/users/:userId 
 
 ## Shopping cart
-* POST /api/users/cart
-* PUT /api/users/cart/:itemId
-* DELETE /api/users/cart/:itemId
+* POST /api/users/:userId/cart
+* PUT /api/users/:userId/cart/:productId  (update quantity)
+* DELETE /api/users/:userId/cart/:productId
 
 
 ## Orders
-* POST /api/users/orders
+* POST /api/users/:userId/orders
 
 ## Reviews
 * POST /api/products/:productId/reviews
