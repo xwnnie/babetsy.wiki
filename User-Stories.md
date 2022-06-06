@@ -6,12 +6,6 @@
 ## Product Listings
 * R: As a logged in or logged out user, I'd like to be able to browse all product listings and see details and reviews of a specific product.
 
-## Shopping Cart
-As a logged in user:
-* C: I'd like to be able to add any product and quantity (maximum 10 at a time and not exceeding stock volume) into my shopping cart
-* R: I'd like to be able to view products and quantities in my shopping cart. 
-* U: I'd like to be able to update quantity of a product (maximum 10 at a time and not exceeding stock volume) in my shopping cart.
-* D: I'd like to be able to remove any product in my shopping cart.
 
 ## Orders
 As a logged in user:
