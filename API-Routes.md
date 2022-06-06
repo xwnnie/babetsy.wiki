@@ -15,13 +15,14 @@
 
 ### Orders
 * `POST /api/users/:userId/orders`
+* `DELETE /api/orders/:orderID`  (within one hour after an order is placed)
 
 ### Reviews
 * `POST /api/products/:productId/reviews`
 * `PUT /api/reviews/:reviewId`
 * `DELETE /api/reviews/:reviewId`
 
-### BONOUS: Favorites
+### BONUS: Favorites
 * `POST /api/users/:userId/faves `
 * `DELETE /api/users/:userId/faves/:productId`
 
