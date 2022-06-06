@@ -28,18 +28,6 @@
 * category_id references Categories table
 
 
-#  Cart_items
-|column name | data type | details  |
-|------------|-----------|----------|
-|   id       | integer   | not null, primary key|
-|buyer_id|integer|not null|
-|product_id|integer|not null|
-|quantity|integer|not null|
-
-* buyer_id references Users table
-* product_id references Products table
-
-
 #  Orders
 |column name | data type | details  |
 |------------|-----------|----------|
