@@ -58,9 +58,15 @@
 * product_id references Products table
 
 
+#  Categories
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+| name | string(30) | not null, unique|
 
 
-#  BONUS: Faves
+
+# Faves
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
