@@ -38,10 +38,7 @@
 
 
 
-
-
-# BONUS
-## 8. Favorites
+## BONUS: Favorites
 * logged in users can add any product to their list of favorite 
 * logged in users can view all products in their list of favorite
 * logged in users can remove any product from their list of favorite 
