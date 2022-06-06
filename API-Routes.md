@@ -17,7 +17,7 @@
 * `PUT /api/reviews/:reviewId`
 * `DELETE /api/reviews/:reviewId`
 
-### BONUS: Favorites
+### Favorites
 * `POST /api/users/:userId/faves `
 * `DELETE /api/users/:userId/faves/:productId`
 
