@@ -1,5 +1,6 @@
 
-<img width="1001" alt="babetsy-db" src="https://user-images.githubusercontent.com/50897748/172024061-bcaac8a3-4731-4681-8555-a8b2e7d0fa81.png">
+<img width="957" alt="babetsy-db" src="https://user-images.githubusercontent.com/50897748/172244300-f353084d-c0a5-4b07-baca-ad82a6a0050d.png">
+
 
 
 
@@ -8,8 +9,9 @@
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | username | string(30) | unique, not null|
-|email|string|not null, unique|
-|password|string|not null|
+|email|string(30)|not null, unique|
+|password|string(30)|not null|
+|address|string(100)|not null|
 
 
 #  Products
@@ -21,10 +23,8 @@
 | quantity | integer | not null|
 | description | text |not null |
 |image|string(255)|not null|
-|seller_id|integer|not null|
 |category_id|integer|not null|
 
-* seller_id references Users table
 * category_id references Categories table
 
 
@@ -68,7 +68,9 @@
 * product_id references Products table
 
 
-#  Faves
+
+
+#  BONUS: Faves
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
