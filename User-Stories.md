@@ -30,7 +30,7 @@ As a logged in user:
 * R: As a logged in or logged out user, I'd like to be able to view products by categories. When I click on a category name on the navbar, I will be directed to a page showing all product listings under that category. When I click on any listing of product, I will be directed to the product's page.
 
 
-## BONUS: favorite
+## favorite
 As a logged in user:
 * C: I'd like to be able to add product to my favorites when I'm on the product's page. 
 * R: I'd like to be able to view all favorite products when I'm on my favorites page.
