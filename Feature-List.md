@@ -18,7 +18,7 @@
 ## 4. Orders
 * logged in users can place orders on a product page
 * logged in users can checkout items in their shopping cart and place orders
-* logged in users can update information (shipping address, quantity) of orders they placed marked as "pending status"
+* logged in users can update information (shipping address) of orders they placed marked as "pending status"
 * logged in users can cancel orders they placed marked as "pending status"
 * all newly-placed orders will have status updated to be "confirmed" after one hour.
 
