@@ -9,16 +9,16 @@
 * `PUT /api/users/:userId` (update shipping address)
 
 ### Orders
-* `POST /api/users/:userId/orders`
-* `DELETE /api/orders/:orderID`  (within one hour after an order is placed)
+* `POST /api/orders`
+* `DELETE /api/orders/:orderId`  (within one hour after an order is placed)
 
 ### Reviews
-* `POST /api/products/:productId/reviews`
+* `POST /api/reviews`
 * `PUT /api/reviews/:reviewId`
 * `DELETE /api/reviews/:reviewId`
 
 ### Favorites
-* `POST /api/users/:userId/faves `
-* `DELETE /api/users/:userId/faves/:productId`
+* `POST /api/users/:userId/favorites/:productId`
+* `DELETE /api/users/:userId/favorites/:productId`
 
 
