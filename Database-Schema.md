@@ -1,5 +1,8 @@
 
-<img width="885" alt="babetsy-db" src="https://user-images.githubusercontent.com/50897748/172263857-5bc01d27-a548-464a-b674-9dd56b07ff9c.png">
+
+<img width="796" alt="babetsy-db" src="https://user-images.githubusercontent.com/50897748/173257812-7e845705-7700-4316-ba37-b8e1dae0f8f4.png">
+
+
 
 
 
@@ -13,6 +16,8 @@
 | username | string(30) | unique, not null|
 |email|string(30)|not null, unique|
 |password|string(30)|not null|
+| full_name | string(30) | not null|
+| phone | string(20) | not null|
 |address|string(100)|not null|
 
 
@@ -38,12 +43,25 @@
 |product_id|integer|not null|
 |quantity|integer|not null|
 |order_number|integer|not null|
+| full_name | string(30) | not null|
+| phone | string(20) | not null|
+|address|string(100)|not null|
 |created_at|datetime|not null|
 
 * buyer_id references Users table
 * product_id references Products table
 
+#  Cart_items
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+|buyer_id|integer|not null|
+|product_id|integer|not null|
+|quantity|integer|not null|
 
+
+* buyer_id references Users table
+* product_id references Products table
 
 #  Reviews
 |column name | data type | details  |
