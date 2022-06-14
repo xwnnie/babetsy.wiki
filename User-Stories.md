@@ -18,7 +18,7 @@ As a logged in user:
 ## Reviews
 As a logged in user:
 * C: I'd like to be able to leave review(s) on any product I've purchased once. 
-* R: I'd like to be able to view all reviews on a product when I'm on the product's page, and view my review(s) on all products I've purchased once on my order history page.
+* R: I'd like to be able to view all reviews on a product when I'm on the product's page, and view my review(s) on all products I've purchased once on my account/reviews page.
 * U: I'd like to be able to update my reviews on a product when I'm my order history page.
 * D: I'd like to be able to delete my reviews on a product when I'm my order history page.
 
