@@ -11,16 +11,16 @@
 As a logged in user:
 * C: I'd like to be able to checkout my shopping cart and place an order.
 * R: I'd like to be able to view all of my orders in order history.
-* U: I'd like to be able to update shipping address for an order I placed less than an hour ago and marked as "pending status".
-* D: I'd like to be able to cancel an order I placed less than an hour ago and marked as "pending status".
+* U: I'd like to be able to update shipping address for when I'm placing an order.
+* D: I'd like to be able to cancel an order I placed less than an hour ago.
 
 
 ## Reviews
 As a logged in user:
 * C: I'd like to be able to leave review(s) on any product I've purchased once. 
-* R: I'd like to be able to view all reviews on a product when I'm on the product's page, and view my review(s) on a product I've purchased once on the product's page.
-* U: I'd like to be able to update my reviews on a product when I'm on the product's page.
-* D: I'd like to be able to delete my reviews on a product when I'm on the product's page.
+* R: I'd like to be able to view all reviews on a product when I'm on the product's page, and view my review(s) on all products I've purchased once on my order history page.
+* U: I'd like to be able to update my reviews on a product when I'm my order history page.
+* D: I'd like to be able to delete my reviews on a product when I'm my order history page.
 
 
 ## Search
@@ -32,6 +32,6 @@ As a logged in user:
 
 ## favorite
 As a logged in user:
-* C: I'd like to be able to add product to my favorites when I'm on the product's page. 
+* C: I'd like to be able to add product to my favorites when I'm on the product's page or products listings page. 
 * R: I'd like to be able to view all favorite products when I'm on my favorites page.
-* D: I'd like to be able to unfavorite a product I'm on the product's page.
+* D: I'd like to be able to unfavorite a product I'm on the product's page, products listings page or my favorites page.
