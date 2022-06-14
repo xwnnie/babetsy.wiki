@@ -2,7 +2,7 @@
 * `/`
 
 ### products by category
-* `/categories/:categoryId`
+* `/categories/:categoryName`
 
 ### a single product
 * `/products/:productId`
@@ -10,8 +10,14 @@
 ### my shopping cart
 * `/cart`
 
-### my order history
-* `/orders`
+### my account settings
+* `/my-account`
 
-### BONUS: my favorites
-* `/favorites`
+### my order history
+* `/my-orders`
+
+###  my reviews
+* `/my-reviews`
+
+###  my favorites
+* `/my-favorites`
