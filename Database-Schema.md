@@ -13,7 +13,7 @@
 |email|string(30)|not null, unique|
 |password|string(20)|not null|
 | full_name | string(30) | not null|
-| phone | string(20) | not null|
+| phone | string(10) | not null|
 |address|string(100)|not null|
 
 
