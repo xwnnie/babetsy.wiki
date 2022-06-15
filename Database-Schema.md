@@ -5,17 +5,13 @@
 
 
 
-
-
-
-
 #  Users
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | username | string(30) | unique, not null|
 |email|string(30)|not null, unique|
-|password|string(30)|not null|
+|password|string(20)|not null|
 | full_name | string(30) | not null|
 | phone | string(20) | not null|
 |address|string(100)|not null|
@@ -67,7 +63,7 @@
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
-| content | text | not null|
+| content | string(250) | not null|
 |author_id|integer|not null|
 |product_id|integer|not null|
 |created_at|datetime|not null|
